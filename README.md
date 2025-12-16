@@ -1,44 +1,35 @@
 # Embedded Water Management Systems
 
-> Project demonstrating technical skills and practical implementation
+> **Project demonstrating technical skills and practical implementation**
 
-## 📋 Table of Contents
-- [Overview](#overview)
-- [Technologies](#technologies)
-- [Features](#features)
-- [Technical Skills](#technical-skills)
-- [External Links](#external-links)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Project Status](#project-status)
-- [Keywords](#keywords)
+---
 
-## 🎯 Overview
-
-**Project Name:** Embedded Water Management Systems
+## 📋 Overview
 
 **Categories:** IoT/Embedded Systems, Environmental/Energy
 
+**Technologies:** Multiple Technologies, Embedded Systems
+
 **Project Period:** June 2025 - August 2025
 
-**Status:** Completed and Maintained
+**Status:** Completed and Maintained | **Last Updated:** August 2025
 
-**Last Updated:** August 2025
+---
 
-### Description
+## 🚀 Description
 
 Project demonstrating technical skills and practical implementation
 
-## 🚀 Technologies
+---
 
-Multiple Technologies, Embedded Systems
-
-## ✨ Features
+## 💡 Project Highlights
 
 - Successfully developed and deployed Embedded Water Management Systems
 - Implemented using Multiple Technologies, Embedded Systems
 - Demonstrated proficiency in IoT/Embedded Systems, Environmental/Energy
 - Received 1 star from the developer community
+
+---
 
 ## 🛠️ Technical Skills
 
@@ -51,47 +42,33 @@ Multiple Technologies, Embedded Systems
 - Version Control (Git/GitHub)
 - Project Management
 
-## 🔗 External Links
+---
 
-Live Deployment (Netlify):
-- https://peppy-longma-3e4c41.netlify.app/
+## 🔗 Links & Resources
 
-Video Tutorials/Demos (YouTube):
-- https://www.youtube.com/playlist?list=PLrZbkNpNVSww3QIStzPcdd2qOiZF5aa6b
+### 🌐 Live Deployments
+- [https://peppy-longma-3e4c41.netlify.app/](https://peppy-longma-3e4c41.netlify.app/)
 
-Live Demo:
-- https://img.shields.io/badge/Website-Live-brightgreen.svg
+### 📺 Video Tutorials
+- [https://www.youtube.com/playlist?list=PLrZbkNpNVSww3QIStzPcdd2qOiZF5aa6b](https://www.youtube.com/playlist?list=PLrZbkNpNVSww3QIStzPcdd2qOiZF5aa6b)
 
-Documentation:
-- https://en.wikipedia.org/wiki/Solar_power
+### 🎮 Live Demos
+- [https://img.shields.io/badge/Website-Live-brightgreen.svg](https://img.shields.io/badge/Website-Live-brightgreen.svg)
 
-Other Resources:
-- https://www.arduino.cc/
-- https://opensource.org/licenses/MIT
+### 📚 Documentation
+- [https://en.wikipedia.org/wiki/Solar_power](https://en.wikipedia.org/wiki/Solar_power)
 
-## 📦 Installation
+### 🔧 Other Resources
+- [https://www.arduino.cc/](https://www.arduino.cc/)
+- [https://opensource.org/licenses/MIT](https://opensource.org/licenses/MIT)
 
-```bash
-# Clone the repository
-git clone https://github.com/HorizonHnk/Embedded-Water-Management-Systems
+---
 
-# Navigate to the project directory
-cd Embedded-Water-Management-Systems
+## 📦 Repository
 
-# Install dependencies (if applicable)
-# npm install
-# or
-# pip install -r requirements.txt
-```
+**GitHub:** [https://github.com/HorizonHnk/Embedded-Water-Management-Systems](https://github.com/HorizonHnk/Embedded-Water-Management-Systems)
 
-## 💻 Usage
-
-Please refer to the project-specific documentation for detailed usage instructions.
-
-## 📊 Project Status
-
-- **Status:** Completed and Maintained
-- **Last Updated:** August 2025
+---
 
 ## 🏷️ Keywords
 
@@ -104,16 +81,8 @@ Multiple Technologies, Embedded Systems, IoT/Embedded Systems, Environmental/Ene
 **Henock Mukonkole (HorizonHnk)**
 
 - GitHub: [@henockhnk092-dot](https://github.com/henockhnk092-dot/)
-- Portfolio: [86 Technical Projects](https://github.com/henockhnk092-dot/)
-
-## 📄 License
-
-This project is part of my professional portfolio. Please contact me for licensing information.
-
-## 🤝 Contributing
-
-This is a portfolio project, but feedback and suggestions are always welcome!
+- Portfolio: [90 Technical Projects](https://github.com/henockhnk092-dot/)
 
 ---
 
-*Generated as part of HorizonHnk's GitHub Portfolio Restoration Project*
+*Part of my professional portfolio showcasing expertise in IoT/Embedded Systems, Environmental/Energy*
